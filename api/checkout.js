@@ -64,6 +64,7 @@ module.exports = async (req, res) => {
     mode: "payment",
     allow_promotion_codes: true,
     billing_address_collection: "auto",
+    phone_number_collection: { enabled: true },
     shipping_options: shippingOptions,
     shipping_address_collection: {
       allowed_countries: [
