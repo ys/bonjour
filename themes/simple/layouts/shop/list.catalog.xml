@@ -1,0 +1,40 @@
+{{- /* Product feed for Meta Commerce Manager (Instagram/Facebook Shop). Served at /shop/catalog.xml */ -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+<channel>
+  <title>{{ .Site.Title }} — {{ .Title }}</title>
+  <link>{{ .Permalink }}</link>
+  <description>{{ .Description }}</description>
+  {{- range where .RegularPages ".Params.archived" "!=" true }}
+  {{- $offer := partialCached "shop/offer.html" . .RelPermalink }}
+  {{- if $offer.price }}
+  {{- $images := .Resources.ByType "image" }}
+  {{- $main := $images.GetMatch "{*feature*,*cover*,*front*,*thumbnail*}" | default (index $images 0) }}
+  {{- $desc := .Params.description | default (.Plain | truncate 900) | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace }}
+  <item>
+    <g:id>{{ .File.ContentBaseName | default .File.Dir | path.Base }}</g:id>
+    <g:title>{{ .Title }}</g:title>
+    <g:description>{{ $desc }}</g:description>
+    <g:link>{{ .Permalink }}</g:link>
+    {{- with $main }}
+    <g:image_link>{{ (.Process "resize 1200x jpg q90").Permalink }}</g:image_link>
+    {{- end }}
+    {{- range first 10 $images }}
+    {{- if ne .Name $main.Name }}
+    <g:additional_image_link>{{ (.Process "resize 1200x jpg q90").Permalink }}</g:additional_image_link>
+    {{- end }}
+    {{- end }}
+    <g:availability>{{ cond $offer.soldout "out of stock" "in stock" }}</g:availability>
+    {{- if and (not $offer.soldout) (ne (printf "%v" $offer.stock) "") }}
+    <g:quantity_to_sell_on_facebook>{{ $offer.stock }}</g:quantity_to_sell_on_facebook>
+    {{- end }}
+    <g:condition>new</g:condition>
+    <g:price>{{ printf "%.2f" (float $offer.price) }} {{ $offer.currency | upper }}</g:price>
+    <g:brand>{{ .Site.Params.author.name }}</g:brand>
+    <g:product_type>{{ cond (in (lower .Title) "zine") "Zines" "Prints" }}</g:product_type>
+    <g:google_product_category>{{ cond (in (lower .Title) "zine") "Media > Magazines & Newspapers" "Home & Garden > Decor > Artwork > Posters, Prints, & Visual Artwork" }}</g:google_product_category>
+  </item>
+  {{- end }}
+  {{- end }}
+</channel>
+</rss>

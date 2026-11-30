@@ -106,6 +106,12 @@ disableKinds = ["taxonomy", "term"]
   baseName = "feed"
   isPlainText = true
 
+[outputFormats.catalog]
+  mediaType = "application/xml"
+  baseName = "catalog"
+  isPlainText = false
+  notAlternative = true
+
 [outputs]
   home = [ "html", "rss", "jsonfeed" ]
   section = [ "html", "rss", "jsonfeed" ]

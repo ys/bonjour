@@ -8,4 +8,5 @@ menu:
     weight: 5
 linktitle: "Shop"
 type: "shop"
+outputs: ["html", "rss", "jsonfeed", "catalog"]
 ---
