@@ -320,6 +320,7 @@ module.exports = async (req, res) => {
   res.end(
     JSON.stringify({
       sessionId: session.id,
+      url: session.url,
       publishableKey: process.env.STRIPE_PUBLISHABLE_KEY,
     }),
   );

@@ -17,7 +17,7 @@ id,title,description,availability,condition,price,link,image_link,additional_ima
   (cond $offer.soldout "out of stock" "in stock")
   "new"
   (printf "%.2f %s" (float $offer.price) (upper $offer.currency))
-  .Permalink
+  (printf "%s%s" .Permalink (cond $offer.soldout "" "?buy=1"))
   (cond (ne $main nil) (($main.Process "resize 1200x jpg q90").Permalink) "")
   (delimit $extra ",")
   .Site.Params.author.name

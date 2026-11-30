@@ -46,6 +46,14 @@ document.addEventListener("DOMContentLoaded", function () {
         buy.addEventListener(ev, loadStripe, { once: true, passive: true });
       });
     }
+    // ?buy=1 (catalog links from Instagram/Facebook) goes straight to Stripe.
+    // Drop the param first so "back" from Stripe lands on the product page, not another redirect.
+    if (params.has("buy") && !form.querySelector("select")) {
+      params.delete("buy");
+      var qs = params.toString();
+      history.replaceState(null, "", window.location.pathname + (qs ? "?" + qs : "") + window.location.hash);
+      form.requestSubmit();
+    }
   }
 
   // Check stock on single product page
@@ -214,6 +222,10 @@ function handleFormSubmission(event) {
       return res.json();
     })
     .then(function (response) {
+      if (response.url) {
+        window.location.href = response.url;
+        return new Promise(function () {});
+      }
       return loadStripe().then(function () {
         return response;
       });

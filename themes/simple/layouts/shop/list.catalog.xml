@@ -15,7 +15,7 @@
     <g:id>{{ .File.ContentBaseName | default .File.Dir | path.Base }}</g:id>
     <g:title>{{ .Title }}</g:title>
     <g:description>{{ $desc }}</g:description>
-    <g:link>{{ .Permalink }}</g:link>
+    <g:link>{{ .Permalink }}{{ if not $offer.soldout }}?buy=1{{ end }}</g:link>
     {{- with $main }}
     <g:image_link>{{ (.Process "resize 1200x jpg q90").Permalink }}</g:image_link>
     {{- end }}
