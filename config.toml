@@ -112,6 +112,12 @@ disableKinds = ["taxonomy", "term"]
   isPlainText = false
   notAlternative = true
 
+[outputFormats.catalogcsv]
+  mediaType = "text/csv"
+  baseName = "catalog"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
   home = [ "html", "rss", "jsonfeed" ]
   section = [ "html", "rss", "jsonfeed" ]

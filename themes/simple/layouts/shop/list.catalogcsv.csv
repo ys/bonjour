@@ -1,0 +1,30 @@
+{{- /* CSV product feed for Meta Commerce Manager. Served at /shop/catalog.csv; same ids as catalog.xml */ -}}
+id,title,description,availability,condition,price,link,image_link,additional_image_link,brand,quantity_to_sell_on_facebook,product_type,google_product_category
+{{ range where .RegularPages ".Params.archived" "!=" true -}}
+{{- $offer := partialCached "shop/offer.html" . .RelPermalink -}}
+{{- if $offer.price -}}
+{{- $images := .Resources.ByType "image" -}}
+{{- $main := $images.GetMatch "{*feature*,*cover*,*front*,*thumbnail*}" | default (index $images 0) -}}
+{{- $extra := slice -}}
+{{- range first 10 $images }}{{ if ne .Name $main.Name }}{{ $extra = $extra | append (.Process "resize 1200x jpg q90").Permalink }}{{ end }}{{ end -}}
+{{- $desc := .Params.description | default (.Plain | truncate 900) | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- $zine := in (lower .Title) "zine" -}}
+{{- $qty := "" }}{{ if and (not $offer.soldout) (ne (printf "%v" $offer.stock) "") }}{{ $qty = printf "%v" $offer.stock }}{{ end -}}
+{{- $cols := slice
+  (.File.ContentBaseName | default .File.Dir | path.Base)
+  .Title
+  $desc
+  (cond $offer.soldout "out of stock" "in stock")
+  "new"
+  (printf "%.2f %s" (float $offer.price) (upper $offer.currency))
+  .Permalink
+  (cond (ne $main nil) (($main.Process "resize 1200x jpg q90").Permalink) "")
+  (delimit $extra ",")
+  .Site.Params.author.name
+  $qty
+  (cond $zine "Zines" "Prints")
+  (cond $zine "Media > Magazines & Newspapers" "Home & Garden > Decor > Artwork > Posters, Prints, & Visual Artwork")
+-}}
+{{- range $i, $c := $cols }}{{ if $i }},{{ end }}"{{ replace (string $c) `"` `""` }}"{{ end }}
+{{ end -}}
+{{- end -}}

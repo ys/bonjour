@@ -52,6 +52,13 @@
 {{- if $offer.price }}
 <meta property="product:price:amount" content="{{ $offer.price }}" />
 <meta property="product:price:currency" content="{{ $offer.currency }}" />
+{{- if and .IsPage (eq .Type "shop") }}
+{{- /* Same id as g:id in shop/list.catalog.xml so Meta pixel and catalog feed match */}}
+<meta property="product:retailer_item_id" content="{{ .File.ContentBaseName | default .File.Dir | path.Base }}" />
+<meta property="product:availability" content="{{ cond $offer.soldout "out of stock" "in stock" }}" />
+<meta property="product:condition" content="new" />
+<meta property="product:brand" content="{{ .Site.Params.author.name }}" />
+{{- end }}
 {{ end }}
 
 {{- /* If it is part of a series, link to related articles */}}
