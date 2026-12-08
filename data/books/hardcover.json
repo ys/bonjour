@@ -4561,40 +4561,6 @@
           }
         },
         {
-          "book_id": 324768,
-          "rating": 3,
-          "date_added": "2021-03-26",
-          "user_book_status": {
-            "slug": "read"
-          },
-          "user_book_reads": [
-            {
-              "finished_at": "2022-01-05"
-            }
-          ],
-          "edition": {
-            "isbn_10": "1615193588",
-            "isbn_13": "9781615193585",
-            "pages": 393,
-            "release_date": "2016-01-01"
-          },
-          "book": {
-            "title": "How to Read Water Clues and Patterns from Puddles to the Sea",
-            "subtitle": "Clues & Patterns from Puddles to the Sea",
-            "slug": "how-to-read-water-clues-and-patterns-from-puddles-to-the-sea-2016",
-            "contributions": [
-              {
-                "author": {
-                  "name": "Tristan Gooley"
-                }
-              }
-            ],
-            "image": {
-              "url": "https://assets.hardcover.app/external_data/45075095/6064e49477412030198a8aca423fe4d1a86df72b.jpeg"
-            }
-          }
-        },
-        {
           "book_id": 1400404,
           "rating": 4,
           "date_added": "2021-03-26",
@@ -13092,6 +13058,40 @@
             ],
             "image": {
               "url": "https://assets.hardcover.app/edition/31601422/3a01ea07-01f4-45a2-9940-6fc7e00e0d08.jpeg"
+            }
+          }
+        },
+        {
+          "book_id": 1907889,
+          "rating": 3,
+          "date_added": "2021-03-26",
+          "user_book_status": {
+            "slug": "read"
+          },
+          "user_book_reads": [
+            {
+              "finished_at": "2022-01-05"
+            }
+          ],
+          "edition": {
+            "isbn_10": "1615193588",
+            "isbn_13": "9781615193585",
+            "pages": 416,
+            "release_date": "2016-01-01"
+          },
+          "book": {
+            "title": "How to Read Water: Clues and Patterns from Puddles to the Sea: Learn to Gauge Depth, Navigate, Forecast Weather, and Make Other Predictions with Water",
+            "subtitle": "Clues and Patterns from Puddles to the Sea: Learn to Gauge Depth, Navigate, Forecast Weather, and Make Other Predictions with Water",
+            "slug": "how-to-read-water",
+            "contributions": [
+              {
+                "author": {
+                  "name": "Tristan Gooley"
+                }
+              }
+            ],
+            "image": {
+              "url": "https://assets.hardcover.app/edition/32054760/6ddd0b6cb0eac75bd6021613ac1b6a2f73d1cdfa.jpeg"
             }
           }
         }
