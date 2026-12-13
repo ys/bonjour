@@ -1,3 +1,52 @@
+- _id: 1965656094
+  link: 'https://substack.com/inbox/post/227526954'
+  title: Journal de Novembre / Créer avec ses mains
+  excerpt: >-
+    12 ~ Un mois sur les routes, des rencontres et un carnet qui se remplit de
+    photos
+  note: ''
+  type: article
+  user:
+    $ref: users
+    $id: 1617030
+  cover: >-
+    https://substackcdn.com/image/fetch/$s_!TPiO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.484!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97b95177-1d84-4dc4-8cd5-3fefb3e4ee09_3372x2516.jpeg
+  media:
+    - link: >-
+        https://substackcdn.com/image/fetch/$s_!TPiO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.484!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97b95177-1d84-4dc4-8cd5-3fefb3e4ee09_3372x2516.jpeg
+      type: image
+    - link: >-
+        https://substackcdn.com/image/fetch/$s_!f-jw!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fmarineburucoa.substack.com%2Fapi%2Fv1%2Fpost_preview%2F227526954%2Ftwitter.jpg%3Fcrop%3D0.5000%253A0.4840%26version%3D4
+      type: image
+  tags:
+    - diary
+    - photography
+  important: true
+  reminder:
+    date: null
+  removed: false
+  created: '2026-12-13T14:56:28.620Z'
+  collection:
+    $ref: collections
+    $id: -1
+    oid: -1
+  highlights: []
+  lastUpdate: '2026-12-13T14:56:32.664Z'
+  domain: substack.com
+  creatorRef:
+    _id: 1617030
+    avatar: ''
+    name: bonjouryannick
+    email: ''
+  sort: 1965656094
+  broken: false
+  cache:
+    status: ready
+    created: '2026-12-13T15:01:56.064Z'
+    size: 4059207
+  collectionId: -1
+  collection_name: null
+  parsed: {}
 - _id: 1941208554
   link: >-
     https://thedesignfiles.net/2026/11/architecture-flooded-gums-marker?ref=DenseDiscovery-416
