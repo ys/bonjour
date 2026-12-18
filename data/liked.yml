@@ -1,3 +1,47 @@
+- _id: 1969648959
+  link: 'https://boredddd.com/conversations/pedro-scansetti'
+  title: Pedro Scansetti
+  excerpt: >-
+    Pedro Scansetti is a filmmaker and photographer from Rio de Janeiro, based
+    in Peniche, Portugal, and the director of From Dust to Dream.
+  note: ''
+  type: article
+  user:
+    $ref: users
+    $id: 1617030
+  cover: >-
+    https://boredddd.com/conversations/pedro-scansetti/opengraph-image?bed7e8e6c5e7aed3
+  media:
+    - link: >-
+        https://boredddd.com/conversations/pedro-scansetti/opengraph-image?bed7e8e6c5e7aed3
+      type: image
+  tags: []
+  important: true
+  reminder:
+    date: null
+  removed: false
+  created: '2026-12-17T12:55:16.532Z'
+  collection:
+    $ref: collections
+    $id: -1
+    oid: -1
+  highlights: []
+  lastUpdate: '2026-12-17T12:55:17.728Z'
+  domain: boredddd.com
+  creatorRef:
+    _id: 1617030
+    avatar: ''
+    name: bonjouryannick
+    email: ''
+  sort: 1969648959
+  broken: false
+  cache:
+    status: ready
+    created: '2026-12-17T13:00:34.222Z'
+    size: 3316923
+  collectionId: -1
+  collection_name: null
+  parsed: {}
 - _id: 1965656094
   link: 'https://substack.com/inbox/post/227526954'
   title: Journal de Novembre / Créer avec ses mains
