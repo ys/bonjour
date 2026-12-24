@@ -4969,7 +4969,7 @@
               }
             ],
             "image": {
-              "url": "https://assets.hardcover.app/edition/32297048/415ed5877e1626bbffc93fc4963871566fdb798e.jpeg"
+              "url": "https://assets.hardcover.app/external_data/5010431/f60f4fe0e44e303616f23fbc84969017ed5ac470.jpeg"
             }
           }
         },
@@ -6477,40 +6477,6 @@
             ],
             "image": {
               "url": "https://assets.hardcover.app/edition/32675858/f0c399ffbd16b1b37747a7b0a3204a25c82f3703.jpeg"
-            }
-          }
-        },
-        {
-          "book_id": 1125251,
-          "rating": 3,
-          "date_added": "2024-08-29",
-          "user_book_status": {
-            "slug": "read"
-          },
-          "user_book_reads": [
-            {
-              "finished_at": "2024-09-15"
-            }
-          ],
-          "edition": {
-            "isbn_10": "2889730107",
-            "isbn_13": "9782889730100",
-            "pages": 614,
-            "release_date": "2015-09-30"
-          },
-          "book": {
-            "title": "O livro dos Baltimore",
-            "subtitle": null,
-            "slug": "o-livro-dos-baltimore",
-            "contributions": [
-              {
-                "author": {
-                  "name": "Joël Dicker"
-                }
-              }
-            ],
-            "image": {
-              "url": "https://assets.hardcover.app/book_mappings/7364244/67f215161dacbf515dcbdaf9039c7b363dd5a784.jpeg"
             }
           }
         },
@@ -12985,6 +12951,40 @@
             ],
             "image": {
               "url": "https://assets.hardcover.app/external_data/59959933/2f25c841364281728ab84ff14cc1bf61d4f3f8e0.jpeg"
+            }
+          }
+        },
+        {
+          "book_id": 525038,
+          "rating": 3,
+          "date_added": "2024-08-29",
+          "user_book_status": {
+            "slug": "read"
+          },
+          "user_book_reads": [
+            {
+              "finished_at": "2024-09-15"
+            }
+          ],
+          "edition": {
+            "isbn_10": "2889730107",
+            "isbn_13": "9782889730100",
+            "pages": 614,
+            "release_date": "2015-09-30"
+          },
+          "book": {
+            "title": "The Baltimore Boys",
+            "subtitle": null,
+            "slug": "the-baltimore-boys",
+            "contributions": [
+              {
+                "author": {
+                  "name": "Joël Dicker"
+                }
+              }
+            ],
+            "image": {
+              "url": "https://assets.hardcover.app/edition/32121796/52d8d4adcf51713966e1aeced869e073be3fafef.jpeg"
             }
           }
         },

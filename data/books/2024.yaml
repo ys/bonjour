@@ -157,19 +157,6 @@ books:
       https://assets.hardcover.app/edition/3052562/8ee88616-2541-4a25-8d95-46421ea4980b.jpg
     reading: false
     url: https://hardcover.app/books/fear-and-loathing-in-las-vegas
-  - title: O livro dos Baltimore
-    author: Joël Dicker
-    subtitle: ""
-    date: 2024-09-15
-    read: 2024-09-15
-    rating: 3
-    pages: 614
-    isbn: "2889730107"
-    isbn13: "9782889730100"
-    cover_url: >-
-      https://assets.hardcover.app/book_mappings/7364244/67f215161dacbf515dcbdaf9039c7b363dd5a784.jpeg
-    reading: false
-    url: https://hardcover.app/books/o-livro-dos-baltimore
   - title: The Alaska Sanders Affair
     author: Joël Dicker
     subtitle: From the master of the plot twist
@@ -468,3 +455,16 @@ books:
       https://assets.hardcover.app/external_data/2458342/adad56e13572bbd965a3a3cfa611eba4eaea6e28.jpeg
     reading: false
     url: https://hardcover.app/books/benis-soient-les-enfants-et-les-betes-1970
+  - title: The Baltimore Boys
+    author: Joël Dicker
+    subtitle: ""
+    date: 2024-09-15
+    read: 2024-09-15
+    rating: 3
+    pages: 614
+    isbn: "2889730107"
+    isbn13: "9782889730100"
+    cover_url: >-
+      https://assets.hardcover.app/edition/32121796/52d8d4adcf51713966e1aeced869e073be3fafef.jpeg
+    reading: false
+    url: https://hardcover.app/books/the-baltimore-boys
