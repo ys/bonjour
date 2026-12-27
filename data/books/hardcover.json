@@ -5206,8 +5206,8 @@
             "release_date": "2014-06-24"
           },
           "book": {
-            "title": "Deep",
-            "subtitle": null,
+            "title": "Deep: Freediving, Renegade Science, and What the Ocean Tells Us About Ourselves",
+            "subtitle": "Freediving, Renegade Science, and What the Ocean Tells Us About Ourselves",
             "slug": "deep",
             "contributions": [
               {
@@ -5217,7 +5217,7 @@
               }
             ],
             "image": {
-              "url": "https://assets.hardcover.app/edition/7995432/8957691-L.jpg"
+              "url": "https://assets.hardcover.app/external_data/31939662/cdcab083a3e74ebad231a659e2f0822a7dee1adf.jpeg"
             }
           }
         },
@@ -11766,36 +11766,6 @@
           }
         },
         {
-          "book_id": 2376151,
-          "rating": null,
-          "date_added": "2026-02-17",
-          "user_book_status": {
-            "slug": "want-to-read"
-          },
-          "user_book_reads": [],
-          "edition": {
-            "isbn_10": "1783353058",
-            "isbn_13": "9781783353057",
-            "pages": 320,
-            "release_date": "2026-02-12"
-          },
-          "book": {
-            "title": "Super Nintendo: The Game-Changing Company That Unlocked the Power of Play",
-            "subtitle": "The Game-Changing Company That Unlocked the Power of Play",
-            "slug": "super-nintendo-the-game-changing-company",
-            "contributions": [
-              {
-                "author": {
-                  "name": "Keza MacDonald"
-                }
-              }
-            ],
-            "image": {
-              "url": "https://assets.hardcover.app/edition/32734274/dcdb8a3413b9afd278341df330458b5ca6e8475f.jpeg"
-            }
-          }
-        },
-        {
           "book_id": 1879489,
           "rating": 4,
           "date_added": "2026-04-05",
@@ -13092,6 +13062,36 @@
             ],
             "image": {
               "url": "https://assets.hardcover.app/edition/32054760/6ddd0b6cb0eac75bd6021613ac1b6a2f73d1cdfa.jpeg"
+            }
+          }
+        },
+        {
+          "book_id": 3095678,
+          "rating": null,
+          "date_added": "2026-02-17",
+          "user_book_status": {
+            "slug": "want-to-read"
+          },
+          "user_book_reads": [],
+          "edition": {
+            "isbn_10": "1783353058",
+            "isbn_13": "9781783353057",
+            "pages": 320,
+            "release_date": "2026-02-12"
+          },
+          "book": {
+            "title": "Super Nintendo",
+            "subtitle": "How One Japanese Company Helped the World Have Fun",
+            "slug": "super-nintendo",
+            "contributions": [
+              {
+                "author": {
+                  "name": "Keza MacDonald"
+                }
+              }
+            ],
+            "image": {
+              "url": "https://assets.hardcover.app/external_data/4573929/d96eb8c7a6e0f39c382d6ce815bf2af5aab2fca4.jpeg"
             }
           }
         }
