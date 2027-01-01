@@ -3030,7 +3030,7 @@
               }
             ],
             "image": {
-              "url": "https://assets.hardcover.app/book_mappings/7333175/223a591bee86613f87269b0010589a4f62368c1f.jpeg"
+              "url": "https://assets.hardcover.app/edition/30399527/d03230d11d233809155af8af3dc9d6db0dde6b7a.jpeg"
             }
           }
         },
@@ -4284,7 +4284,7 @@
             "isbn_10": "1408898969",
             "isbn_13": "9781408898963",
             "pages": 496,
-            "release_date": "2019-09-03"
+            "release_date": "2020-05-19"
           },
           "book": {
             "title": "Humankind: A Hopeful History",
@@ -9426,7 +9426,7 @@
               }
             ],
             "image": {
-              "url": "https://assets.hardcover.app/edition/11016885/93eb5a84-c963-4cd6-8599-593c6c792f5c.jpg"
+              "url": "https://assets.hardcover.app/edition/11016885/3cd94a8a23a699b4a4b259349451b6d24ffdfb1b.jpeg"
             }
           }
         },
@@ -10704,7 +10704,7 @@
               }
             ],
             "image": {
-              "url": "https://assets.hardcover.app/edition/30978184/7925ff2eb7ecc8d86453b3107dc34913e28bc574.jpeg"
+              "url": "https://assets.hardcover.app/edition/30548763/9720f51c921ddeaf902eac339b2eec748bc8a51c.jpeg"
             }
           }
         },
@@ -11723,40 +11723,6 @@
             ],
             "image": {
               "url": "https://assets.hardcover.app/external_data/2458273/2a186d4cffdbd36f2a77a87f34b2b3e1b3fcae0e.jpeg"
-            }
-          }
-        },
-        {
-          "book_id": 446722,
-          "rating": null,
-          "date_added": "2026-10-27",
-          "user_book_status": {
-            "slug": "currently-reading"
-          },
-          "user_book_reads": [
-            {
-              "finished_at": null
-            }
-          ],
-          "edition": {
-            "isbn_10": "0593955978",
-            "isbn_13": "9780593955970",
-            "pages": 589,
-            "release_date": "2025-03-11"
-          },
-          "book": {
-            "title": "The Gate of the Feral Gods",
-            "subtitle": "Dungeon Crawler Carl, Book 4",
-            "slug": "the-gate-of-the-feral-gods",
-            "contributions": [
-              {
-                "author": {
-                  "name": "Matt Dinniman"
-                }
-              }
-            ],
-            "image": {
-              "url": "https://assets.hardcover.app/edition/31943704/04d5cb18-1725-4b03-9303-b6e9ee14942d.jpg"
             }
           }
         },
@@ -13087,6 +13053,142 @@
             ],
             "image": {
               "url": "https://assets.hardcover.app/external_data/4573929/d96eb8c7a6e0f39c382d6ce815bf2af5aab2fca4.jpeg"
+            }
+          }
+        },
+        {
+          "book_id": 446722,
+          "rating": 4.5,
+          "date_added": "2026-10-27",
+          "user_book_status": {
+            "slug": "read"
+          },
+          "user_book_reads": [
+            {
+              "finished_at": "2026-11-04"
+            }
+          ],
+          "edition": {
+            "isbn_10": "0593955978",
+            "isbn_13": "9780593955970",
+            "pages": 589,
+            "release_date": "2025-03-11"
+          },
+          "book": {
+            "title": "The Gate of the Feral Gods",
+            "subtitle": "Dungeon Crawler Carl, Book 4",
+            "slug": "the-gate-of-the-feral-gods",
+            "contributions": [
+              {
+                "author": {
+                  "name": "Matt Dinniman"
+                }
+              }
+            ],
+            "image": {
+              "url": "https://assets.hardcover.app/edition/31943704/04d5cb18-1725-4b03-9303-b6e9ee14942d.jpg"
+            }
+          }
+        },
+        {
+          "book_id": 2002317,
+          "rating": 4,
+          "date_added": "2027-01-01",
+          "user_book_status": {
+            "slug": "read"
+          },
+          "user_book_reads": [
+            {
+              "finished_at": "2026-12-29"
+            }
+          ],
+          "edition": {
+            "isbn_10": "1668035359",
+            "isbn_13": "9781668035351",
+            "pages": 304,
+            "release_date": "2025-01-01"
+          },
+          "book": {
+            "title": "It's Only Drowning",
+            "subtitle": "A True Story of Learning to Surf and the Search for Common Ground",
+            "slug": "its-only-drowning",
+            "contributions": [
+              {
+                "author": {
+                  "name": "David Litt"
+                }
+              }
+            ],
+            "image": {
+              "url": "https://assets.hardcover.app/edition/32171050/ec4ad90cea62b5b19eaab56a68183b978077c1e9.jpeg"
+            }
+          }
+        },
+        {
+          "book_id": 637867,
+          "rating": 4.5,
+          "date_added": "2027-01-01",
+          "user_book_status": {
+            "slug": "read"
+          },
+          "user_book_reads": [
+            {
+              "finished_at": "2026-11-30"
+            }
+          ],
+          "edition": {
+            "isbn_10": "0593955994",
+            "isbn_13": "9780593955994",
+            "pages": 707,
+            "release_date": "2025-04-08"
+          },
+          "book": {
+            "title": "The Butcher's Masquerade",
+            "subtitle": "La Mascarade du boucher - Tome 5 : une aventure de LitRPG. Saga de science-fiction et fantasy post apocalyptique aux millions de lecteurs, Livre nouveauté 2026",
+            "slug": "the-butchers-masquerade",
+            "contributions": [
+              {
+                "author": {
+                  "name": "Matt Dinniman"
+                }
+              }
+            ],
+            "image": {
+              "url": "https://assets.hardcover.app/editions/32004303/0e11e113-fd6c-4363-9a68-da8999b886f5.jpeg"
+            }
+          }
+        },
+        {
+          "book_id": 818989,
+          "rating": 4.5,
+          "date_added": "2027-01-01",
+          "user_book_status": {
+            "slug": "read"
+          },
+          "user_book_reads": [
+            {
+              "finished_at": "2026-12-16"
+            }
+          ],
+          "edition": {
+            "isbn_10": "059395601X",
+            "isbn_13": "9780593956014",
+            "pages": 832,
+            "release_date": "2025-05-13"
+          },
+          "book": {
+            "title": "The Eye of the Bedlam Bride",
+            "subtitle": "Dungeon Crawler Carl, Book 6",
+            "slug": "the-eye-of-the-bedlam-bride",
+            "contributions": [
+              {
+                "author": {
+                  "name": "Matt Dinniman"
+                }
+              }
+            ],
+            "image": {
+              "url": "https://assets.hardcover.app/editions/30829594/3f43c2b5-94bd-4d1b-9e64-35daa4e94b42.jpg"
             }
           }
         }
